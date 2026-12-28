@@ -2,7 +2,7 @@
 The system architecture of ergoCub1.3 is depicted in the following image:
 
 <center>
-  <img src ="../img/ergoCub1.3_architecture.png" width=1000>      
+  <img src ="./img/ergoCub1.3_architecture.png" width=1000>      
 </center>
 
 ### Logic and Harness ergoCub 1.3 Full Robot 

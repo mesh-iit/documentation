@@ -6,13 +6,13 @@
 - In order to find a cable in the Harness file of your robot, you should start looking at this picture to find out where you have to look at. 
 - The Motor&Board_Placement is the document where you can find the wireframe of the robot with all the electronic boards, motors and sensors labels.
 
-<center> <img src ="../img/Harness_position.png" width=500> </center>
+<center> <img src ="./img/Harness_position.png" width=500> </center>
 
 ### **ETHERNET backbone**
 
 The system architecture of iCub 2.x with ETHERNET backbone is depicted in the following image:
 
-<center> <img src ="../img/Architecture_iCub2.5-E3.2.png" width=500> </center>
+<center> <img src ="./img/Architecture_iCub2.5-E3.2.png" width=500> </center>
 
 ### Logic and Harness iCub 2.5-E3.3 (ETH) - Full robot with **COM-EXP** and **MC4-PLUS**
  

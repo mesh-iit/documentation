@@ -35,7 +35,7 @@ On the developer's host PC:
 ## Carrier hardware configuration
 Each carrier board could be equipped with different switches that should be set at the startup. For example, for the `Rogue` carrier, make sure that the switches on the carrier are set like in the picture below, so that the unit can boot manually when pressing the power (PWR) button. DO NOT power on the unit until instructed.
 
-![](../img/switches.jpg)
+![](./img/switches.jpg)
 
 ## Hardware connection
 1. Connect the carrier to the power supply through the provided cable, and set the power supply to 16V/2A.
@@ -43,7 +43,7 @@ Each carrier board could be equipped with different switches that should be set 
 3. Connect the HDMI cable, and the mouse/keyboard to the carrier.
 4. Use the USB-C cable to connect the PC to the OTG USB port on the carrier.
 
-![](../img/usbotg.jpg)
+![](./img/usbotg.jpg)
 
 ## Flash a new image from scratch
 
@@ -86,7 +86,7 @@ With a **Nvidia Jetson Xavier NX**, instead, keep the button RST/RECOVERY presse
 With the **Nvidia Jetson Orin NX**, the procedure is quite the same. The recovery mode could be achieved by pressing the `Force Recovery` and the `Reset` buttons simultaneously, then release the **reset** and, after ~2 sec, release the **FR** button too. The fan should start.
 Force Recovery and Reset buttons can be found in the TOP side of the Carrier as highlighted in the image below:
 
-![](../img/reset-buttons.png "Nvidia Jetson Orin NX Carrier Reset Buttons")
+![](./img/reset-buttons.png "Nvidia Jetson Orin NX Carrier Reset Buttons")
 
 #### Generic information valid for all Jetson version
 In order to check that the board went in recovery mode, run on a terminal in the host
@@ -97,7 +97,7 @@ watch lsusb
 
 The board is in recovery mode if it appears something like this
 
-![](../img/lsusb.png)
+![](./img/lsusb.png)
 
 ### Flash the image
 

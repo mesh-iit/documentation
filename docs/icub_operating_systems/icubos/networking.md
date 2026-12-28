@@ -11,7 +11,7 @@ It isa also available a _bluetooth_ connection on the icub-head, but it currentl
 
 The icub private subnet is the subnnet that connects all the machines in the robot enmviroment, see the schema below
 
-![iCub networking schema](../img/iCub_Logical_network.png)
+![iCub networking schema](./img/iCub_Logical_network.png)
 
 ## icub-head network interfaces
 

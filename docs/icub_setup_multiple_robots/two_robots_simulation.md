@@ -8,7 +8,7 @@ When an iCub model is spawned in gazebo, all the ports that are opened take the 
 
 The **model name** displayed in gazebo is taken `iCub` from the [icub.sdf](https://github.com/robotology/icub-gazebo/blob/master/icub/icub.sdf#L3) file and the gazebo-yarp-plugin motor control board ports and ports of the other gazebo-yarp-plugins you placed in your iCub model are opened with the portprefix `/icubSim`.
 
-<img src ="../img/single_icub_gazebo.png" width=400>
+<img src ="./img/single_icub_gazebo.png" width=400>
 
 If you are trying to put another iCub model in the simulation, it will fail due to the port conflict as it will try to open another set of robot ports with the same port prefix as `/icubSim`. So, in order to get around this problem, you have to **comment out** the line `gazeboYarpPluginsRobotName icubSim` of [gazebo_icub_robotname.ini](https://github.com/robotology/icub-gazebo/blob/master/icub/conf/gazebo_icub_robotname.ini) configuration file.
 
@@ -16,10 +16,10 @@ If you are using the two repositories [icub-gazebo](https://github.com/robotolog
 
 Now, when a first iCub model is spawned in gazebo it takes the default name of `iCub` and all the ports related to it are prefixed with `/iCub`. Similarly, an additional iCub model spawned next to it will have the default name `iCub_0` and all the ports related to this new model are prefixed with `/iCub_0`. In this way multiple robots can be spawned in gazebo simulation environment without any port conflicts.
 
-<img src ="../img/two_icubs_gazebo.png" width=400>
+<img src ="./img/two_icubs_gazebo.png" width=400>
 
 Another important detail concerns the use of `wholeBodyDynamics`. In general, `wholeBodyDynamics` is launched with `yarprobotinterface` with a configuration file like launch-wholebodydynamics.xml that uses `/icubSim` port prefix as shown below:
 
-<img src ="../img/wholebodynamics_example.png" width=400>
+<img src ="./img/wholebodynamics_example.png" width=400>
 
 So, in order to use multiple icub robots in gazebo you need to have multiple `wholebodydynamics.xml` configuration files with port prefixes corresponding to the robots spawned in gazebo.

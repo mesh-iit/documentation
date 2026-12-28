@@ -14,7 +14,7 @@ see [iCub networking](../icub_operating_systems/icubos/networking.md).
 
 ## iCub network interfaces
 
-<center> <img src ="../img/icub2_10-network-architecture.png" width=500> </center>
+<center> <img src ="./img/icub2_10-network-architecture.png" width=500> </center>
 
 The network on iCub can be divided in three parts:
 

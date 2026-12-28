@@ -4,7 +4,7 @@ Here is the table showing the visual differences in between the First version of
 
 |      <center> Neck V1 - First 2 DOFs </center>      |      <center> Neck V2 - First 2 DOFs </center>      |
 | :-------------------------------------------------: | :-------------------------------------------------: |
-| <img src ="../img/neck/neck_V1.png" height = 300px> | <img src ="../img/neck/neck_V2.png" height = 300px> |
+| <img src ="./img/neck/neck_V1.png" height = 300px> | <img src ="./img/neck/neck_V2.png" height = 300px> |
 
 The second release of the neck has 2 tendons and two differential joints to actuate the first 2 DoFs of the neck compared to the 2 serial joints of the previous version of the neck (V1).
 
@@ -52,7 +52,7 @@ Note that the “X” marks in the picture above is the area where the Teflon co
 ### 	2.1	Block version identification
 | Where yields the difference  | Cable Block 1 | Cable Block 2 |
 |: --------: | :--------------: | :-----------------------------: |
-| <img src ="../img/neck/NECK_V2_block.jpg" width = 300px> |<img src ="../img/neck/NECK_V2_BlockV1.png" width = 300px> | <img src ="../img/neck/NECK_V2_BlockV2.png" width = 300px> |
+| <img src ="./img/neck/NECK_V2_block.jpg" width = 300px> |<img src ="./img/neck/NECK_V2_BlockV1.png" width = 300px> | <img src ="./img/neck/NECK_V2_BlockV2.png" width = 300px> |
 | **Tightening System**   | 2 nut screws M2.5x2.5 + Plate  | 2 screws M2x3            |
 
 ### 	2.2	Rules of Thumb (RoT) for a Perfect START:

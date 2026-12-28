@@ -429,7 +429,7 @@ We used the [RUFUS](https://rufus.ie) tool for Windows to put the ISO on a USB m
 
 In RUFUS just select the iSO image, the USB target pendrive and _enable the persistence_ (this will create a secondary partition on the disk where the modified files will are written) as below
 
-![rufus](../img/rufus.png)
+![rufus](./img/rufus.png)
 
 The persistence requires an additional kernel booting parameter to be added in the file `\isolinux\live.cfg` where the line starting with `append boot=` must contain the keyword `persistence`, but the `icub_create-live` script already creates the above file with correct parameters: then, _the ISO file produced by the script does not require any further modification_.
 

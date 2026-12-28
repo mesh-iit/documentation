@@ -252,7 +252,7 @@ Here is the step-by-step procedure (also shown in the animated GIF at the end of
 
 - Update the `CAN` board as usual.
 
-<img src ="../img/procedure-discover-hidden-can-boards.gif" height = 480px>
+<img src ="./img/procedure-discover-hidden-can-boards.gif" height = 480px>
 
 ### Access Strain/Strain2/Strain2c calibration data
 In order to acces the GUI containing the calibration data for F/T sensors do the following.
@@ -275,7 +275,7 @@ In order to acces the GUI containing the calibration data for F/T sensors do the
 
 By running `FirmwareUpdater -h`, you'll be prompted with the list of all available options: 
 
-<img src ="../../firmware/img/cli-options.png" height = 480px>
+<img src ="../firmware/img/cli-options.png" height = 480px>
 
 ### CLI options to change CAN ID and IP address
 Here's below a summary of the CLI functionalities: 
@@ -294,7 +294,7 @@ where :
 - `-g -e SOCKETCAN -i 0 -c 0` is required to use a `SOCKETCAN` device (i.e. `ESD CAN/USB`) with `ID=0` and `canline=0`
 - `-n 1 -k 2` changes old id 1 (-n 1) to 2 (-k 2)
 
-<img src ="../../firmware/img/canId-socketcan.gif" height = 480px>
+<img src ="../firmware/img/canId-socketcan.gif" height = 480px>
 
 
 #### Change CAN ID via ETH
@@ -307,7 +307,7 @@ where :
 - `-g -e ETH -i eth1 -t 10.0.1.1 -c 1` is required to use a `ETH` device (i.e. `ems4`) with `ip address = 10.0.1.1` and `canline=1`
 - `-n 1 -k 2` changes old id 1 (-n 1) to 2 (-k 2)
 
-<img src ="../../firmware/img/canId-eth.gif" height = 480px>
+<img src ="../firmware/img/canId-eth.gif" height = 480px>
 
 
 #### Change IP address of an ETH board
@@ -320,7 +320,7 @@ where :
 - ` -g -e ETH -i eth1` is required to use a `ETH` device (i.e. `ems4`) 
 - `-t 10.0.1.1 -2 10.0.1.2` changes old i`IP address` 10.0.1.1 to 10.0.1.2
 
-<img src ="../../firmware/img/change-ip-address.gif" height = 480px>
+<img src ="../firmware/img/change-ip-address.gif" height = 480px>
 
 ## How to use ETH boards with a different IP subnet
 We provide here the instructions to use ETH boards with a subnet different from the standard 10.0.1.X.
@@ -412,7 +412,7 @@ The software has been compiled also on the Linux machine running `yarprobotinter
 See below an example of `yarprobotinterface` running with a gateway set to `10.0.2.104` connected to an `ems4` board with address `10.0.2.1` and an `F/T` sensor (`strain2`) connected to it.
 
 
-<img src ="../../firmware/img/use-different-subnet.png" height = 340px>
+<img src ="../firmware/img/use-different-subnet.png" height = 340px>
 
 ### Strain2 dedicated CLI Options
 

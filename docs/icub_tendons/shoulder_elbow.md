@@ -68,7 +68,7 @@ La sequenza del  cablaggio dei cavi spalla è la seguente:   Cavo n. (1-2) - (3-
 
 ## 2	Left Shoulder
 
-<img src ='../img/shoulder/ICUB_SHOULDER_LEFT.png' width = 80%>
+<img src ='./img/shoulder/ICUB_SHOULDER_LEFT.png' width = 80%>
 
 
 !!! note "Rules for a good start"
@@ -83,7 +83,7 @@ La sequenza del  cablaggio dei cavi spalla è la seguente:   Cavo n. (1-2) - (3-
 
 |**Block of pulleys**|**Tensioner fully opened**|**Cavity of the tensioner hidden - crimp can't escape**|
 |:-----:|:-----:|:-----:|
-|<img src ='../img/shoulder/block_pulleys.png' height = 400px width = auto>|<img src ='../img/shoulder/tensionner.png' height=400px width = auto>|<img src ='../img/shoulder/tensionner_UPSIDEDOWN.png' height=400px width = auto>|
+|<img src ='./img/shoulder/block_pulleys.png' height = 400px width = auto>|<img src ='./img/shoulder/tensionner.png' height=400px width = auto>|<img src ='./img/shoulder/tensionner_UPSIDEDOWN.png' height=400px width = auto>|
 
 ### 2.1	Left Shoulder Rotation Cable 1 and 2
 
@@ -98,7 +98,7 @@ In order to access the tensioners of cables 1 and 2, you have to remove the smal
 
 |                       Tensioner cover                        |                  Tensioner cover CAD model                   |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| <img src ='../img/shoulder/cable1_2.png' height=400px width = auto> | <img src ='../img/shoulder/cable1_2_blue.png' height=400px width = auto> |
+| <img src ='./img/shoulder/cable1_2.png' height=400px width = auto> | <img src ='./img/shoulder/cable1_2_blue.png' height=400px width = auto> |
 
 
 Let's see the cabling of tendons 1 & 2 in detail:
@@ -114,7 +114,7 @@ Let's see the cabling of tendons 1 & 2 in detail:
 
 |**Crimp cover above the small pulley**|**Left crimp cover**|
 |:-----:|:-----:|
-|<img src ='../img/shoulder/left_crimp_cover_on_pulleys.png' width = 300px>|<img src ='../img/shoulder/L_crimp_cover.png' width = 300px>|
+|<img src ='./img/shoulder/left_crimp_cover_on_pulleys.png' width = 300px>|<img src ='./img/shoulder/L_crimp_cover.png' width = 300px>|
 
 <!--
 Una volta cablato   il cavo, nel passaggio del cavo attorno alla puleggia piccola   RC_TLR_003_P_037 posizionare il copri cavo in abs (plastica) ovvero il   pezzo  IIT_003_P_006_00 SX
@@ -142,11 +142,11 @@ Make sure you face the crimps as shown below before tensioning, in order to have
 
 |                                                              |                                                              |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| <img src ='../img/shoulder/cable1_2_1.png' height=400px width = auto> | <img src ='../img/shoulder/cable1_2_pulley.png' height=400px width = auto> |
+| <img src ='./img/shoulder/cable1_2_1.png' height=400px width = auto> | <img src ='./img/shoulder/cable1_2_pulley.png' height=400px width = auto> |
 
 ### 2.2	Left Shoulder Elevation Cable 3 and 4
 
-<center><img src ='../img/shoulder/ICUB_SHOULDER_LEFT_Cable_3.png' width = 85%></center>
+<center><img src ='./img/shoulder/ICUB_SHOULDER_LEFT_Cable_3.png' width = 85%></center>
 
 > As per cable N1, just route cable N3 following the diagram above and prevent the crimp from escaping by adding the left cover crimp (IITCODE : 1895)
 
@@ -154,7 +154,7 @@ Make sure you face the crimps as shown below before tensioning, in order to have
 Una volta cablato   il cavo, nel passaggio del cavo attorno alla puleggia piccola   RC_TLR_003_P_037 posizionare il copri cavo in abs (plastica) ovvero il   pezzo  IIT_003_P_006_00 SX
 -->
 
-<center><img src ='../img/shoulder/ICUB_SHOULDER_LEFT_Cable_4.png'  width=85%></center>
+<center><img src ='./img/shoulder/ICUB_SHOULDER_LEFT_Cable_4.png'  width=85%></center>
 
 > Route cable N4 as per the diagram above.
 > 
@@ -187,9 +187,9 @@ Una volta cablato   il cavo, nel passaggio del cavo attorno alla puleggia piccol
 
 ### 2.3	Left Shoulder Elevation Cable 8 and 7
 
-<center><img src ='../img/shoulder/ICUB_SHOULDER_LEFT_Cable_8.png'  width="95%"></center>
+<center><img src ='./img/shoulder/ICUB_SHOULDER_LEFT_Cable_8.png'  width="95%"></center>
 
-<center><img src ='../img/shoulder/ICUB_SHOULDER_LEFT_Cable_7.png' width="90%" height="auto"></center>
+<center><img src ='./img/shoulder/ICUB_SHOULDER_LEFT_Cable_7.png' width="90%" height="auto"></center>
 
 
 
@@ -211,7 +211,7 @@ In order to insert these cables, you need to turn the 2 pulleys and align the te
 
 > Those 2 cables are not specifically difficult to route but unfortunately you need to operate cautiously to do NOT damage the electronical boards located beneath the upper arm.
 
-<img src ='../img/shoulder/ICUB_ELBOW_LEFT.png' width = 80%>
+<img src ='./img/shoulder/ICUB_ELBOW_LEFT.png' width = 80%>
 
 !!! warning
 
@@ -246,7 +246,7 @@ Consiglio
 La sequenza del  cablaggio dei cavi spalla è la seguente:   Cavo n. (1-2) - (3-4) - (8-7) - (6-5)
 -->
 
-<img src ='../img/shoulder/ICUB_SHOULDER_RIGHT.png' height=500px width = auto>
+<img src ='./img/shoulder/ICUB_SHOULDER_RIGHT.png' height=500px width = auto>
 
 
 !!! note "Rules for a good start"
@@ -261,7 +261,7 @@ La sequenza del  cablaggio dei cavi spalla è la seguente:   Cavo n. (1-2) - (3-
 
 |**Block of pulleys**|**Tensionner fully opened**|**Cavity of the tensionner hidden - crimp can't escape**|
 |:-----:|:-----:|:-----:|
-|<img src ='../img/shoulder/block_pulleys.png' height = 400px width = auto>|<img src ='../img/shoulder/tensionner.png'height=400px width = auto>|<img src ='../img/shoulder/tensionner_UPSIDEDOWN.png' height=400px width = auto>|
+|<img src ='./img/shoulder/block_pulleys.png' height = 400px width = auto>|<img src ='./img/shoulder/tensionner.png'height=400px width = auto>|<img src ='./img/shoulder/tensionner_UPSIDEDOWN.png' height=400px width = auto>|
 
 ### 4.1	Right Shoulder Rotation Cable 1 and 2
 
@@ -277,7 +277,7 @@ In order to access the tensioners of cables 1 and 2, you have to remove the smal
 
 |                       Tensioner cover                        |                       Tensioner cover                        |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| <img src ='../img/shoulder/cable1_2.png' height=300px width = auto> | <img src ='../img/shoulder/cable1_2_blue.png' height=300px width = auto> |
+| <img src ='./img/shoulder/cable1_2.png' height=300px width = auto> | <img src ='./img/shoulder/cable1_2_blue.png' height=300px width = auto> |
 
 Let's see the cabling of tendons 1 & 2 in detail:
 
@@ -288,7 +288,7 @@ Let's see the cabling of tendons 1 & 2 in detail:
 
 |**Crimp cover above the small pulley**|**Right crimp cover**|
 |:-----:|:-----:|
-|<img src ='../img/shoulder/right_crimp_cover_on_pulleys.png' width = 300px>|<img src ='../img/shoulder/R_crimp_cover.png' width = 300px>|
+|<img src ='./img/shoulder/right_crimp_cover_on_pulleys.png' width = 300px>|<img src ='./img/shoulder/R_crimp_cover.png' width = 300px>|
 
 <!--
 Una volta cablato   il cavo, nel passaggio del cavo attorno alla puleggia piccola   RC_TLR_003_P_037 posizionare il copri cavo in abs (plastica) ovvero il   pezzo  IIT_003_P_006_00 SX
@@ -315,20 +315,20 @@ Make sure you face the crimps as shown below before tensioning, in order to have
 
 |                                             |                                                  |
 | :-----------------------------------------: | :----------------------------------------------: |
-| <img src ='../img/shoulder/cable1_2_1.png'> | <img src ='../img/shoulder/cable1_2_pulley.png'> |
+| <img src ='./img/shoulder/cable1_2_1.png'> | <img src ='./img/shoulder/cable1_2_pulley.png'> |
 
 
 
 ### 4.2	Right Shoulder Elevation Cable 3 and 4
 
-<center><img src ='../img/shoulder/ICUB_SHOULDER_RIGHT_Cable_3.png' width = 85%></center>
+<center><img src ='./img/shoulder/ICUB_SHOULDER_RIGHT_Cable_3.png' width = 85%></center>
 > As per cable N1, just route cable N3 following the diagram above and prevent the crimp from escaping by adding the right cover crimp (IITCODE : 1896)
 
 <!--
 Una volta cablato   il cavo, nel passaggio del cavo attorno alla puleggia piccola   RC_TLR_003_P_037 posizionare il copri cavo in abs (plastica) ovvero il   pezzo  IIT_003_P_006_00 SX
 -->
 
-<center><img src ='../img/shoulder/ICUB_SHOULDER_RIGHT_Cable_4.png'  width=85%></center>
+<center><img src ='./img/shoulder/ICUB_SHOULDER_RIGHT_Cable_4.png'  width=85%></center>
 
 > Route cable N4 as per the diagram above.
 > 
@@ -364,8 +364,8 @@ Una volta cablato   il cavo, nel passaggio del cavo attorno alla puleggia piccol
 ### 4.3	Right Shoulder Elevation Cable 8 and 7
 
 <figure markdown="span">
-    <img src ='../img/shoulder/ICUB_SHOULDER_RIGHT_Cable_8.png' width="90%">
-    <img src ='../img/shoulder/ICUB_SHOULDER_RIGHT_Cable_7.png' width="90%">
+    <img src ='./img/shoulder/ICUB_SHOULDER_RIGHT_Cable_8.png' width="90%">
+    <img src ='./img/shoulder/ICUB_SHOULDER_RIGHT_Cable_7.png' width="90%">
 </figure>
 
 > Once both crimps jumped over the 2 teeth holding the crimp in position - you can start tightening the screws of the tensioners 7 and 8.
@@ -386,7 +386,7 @@ Una volta cablato   il cavo, nel passaggio del cavo attorno alla puleggia piccol
 > Those 2 cables are not specifically difficult to route but unfortunately you need to be cautious to proceed undamaging the electronical board located beneath the upper arm.
 
 <figure markdown="span">
-  <img src ='../img/shoulder/ICUB_ELBOW_RIGHT.png' width="80%">
+  <img src ='./img/shoulder/ICUB_ELBOW_RIGHT.png' width="80%">
 </figure>
 
 !!! warning

@@ -11,7 +11,7 @@ The first conflict is that both the robots can be accessed by logging into the h
 
 The robots' network configuration is set using [netplan](https://netplan.io/examples). Do `ssh icub-head` and go to `/etc/netplan` directory. The configuration files for `netplan` are YAML-based. The configuration file loaded by default is `50-icub.yaml` and its contents are:
 
-<img src ="../img/icub_head_netplan_interfaces_file.png" width=400>
+<img src ="./img/icub_head_netplan_interfaces_file.png" width=400>
 
 Now, change the IP address `10.0.0.2` to some other IP address such as `10.0.0.200`. Once the IP address is changed do `sudo netplan apply` to load the new network configuration file. At this point, you will not be able to access `icub-head` any longer and you need to `ssh 10.0.0.200` to reach the head of the robot.
 

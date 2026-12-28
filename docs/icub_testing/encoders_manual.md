@@ -10,13 +10,13 @@ In order to use the tests available for icub, it is necessary to compile the rob
 This test moves each joint for 1000 cycles and prints out the motor encoder sinusoid. It is important to check if the encoder eventually drifts -meaning that the optical disk is dirty and it needs to be cleaned. The drifting can be seen as a slope in the plot:
 
 <center>
-<img src ="../img/drift1.png"/>
+<img src ="./img/drift1.png"/>
 </center>
 
 A correct example of non-drift is:
 
 <center>
-<img src ="../img/drift2.png"/>
+<img src ="./img/drift2.png"/>
 </center>
 
 ### Motor Encoder Consistency

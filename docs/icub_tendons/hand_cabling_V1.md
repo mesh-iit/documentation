@@ -8,7 +8,7 @@
 
 | Left Forearm V1                                           | Right Forearm V1                                          |
 | --------------------------------------------------------- | --------------------------------------------------------- |
-| <img src ="../gif/lower_arm/L-4RM-V1.gif" height = 600px> | <img src ="../gif/lower_arm/R-4RM-V1.gif" height = 600px> |
+| <img src ="./gif/lower_arm/L-4RM-V1.gif" height = 600px> | <img src ="./gif/lower_arm/R-4RM-V1.gif" height = 600px> |
 
 ## 1 Basic Principles
 
@@ -30,14 +30,14 @@ Refer to the following example pictures:
 
 |                                                          |                                                          |
 | -------------------------------------------------------- | -------------------------------------------------------- |
-| <img src ="../img/hand/Motor_pulley.png" height = 300px> | <img src ="../img/hand/Motor_case.png" height = 300px>   |
-| <img src ="../img/hand/Tubes.png" height = 300px>        | <img src ="../img/hand/Finger_holes.png" height = 300px> |
+| <img src ="./img/hand/Motor_pulley.png" height = 300px> | <img src ="./img/hand/Motor_case.png" height = 300px>   |
+| <img src ="./img/hand/Tubes.png" height = 300px>        | <img src ="./img/hand/Finger_holes.png" height = 300px> |
 
 ###  1.1 General Rules to be Followed
 
 When mounting cables, pay attention to the fact that rotating the motor in a clockwise direction should correspond to a closure of the finger. The definition of clockwise rotation is given in the picture below. This rule is valid for all joints <u>but</u> distal joints; in the case of distal joints the closure of joints depends on some issues that will be discussed later on.
 
-<center> <img src ="../img/hand/General_rules.png" width=500>  </center>
+<center> <img src ="./img/hand/General_rules.png" width=500>  </center>
 
 
 
@@ -118,7 +118,7 @@ Here you will find the overall table describing the the mandatory sheaths to be 
 
 | Left Hand                                                    | Right Hand                                                   |
 | :----------------------------------------------------------- | :----------------------------------------------------------- |
-| <img src ="../img/HAND_WRIST_V2/Opposite_palm-view.png" width="700"> | <img src ="../img/HAND_WRIST_V2/R_Th-opp-d-view.png" width="700"> |
+| <img src ="./img/HAND_WRIST_V2/Opposite_palm-view.png" width="700"> | <img src ="./img/HAND_WRIST_V2/R_Th-opp-d-view.png" width="700"> |
 
 S0 exits the motor case from the hole near the motor (H2). Enters the finger in the hole which is internal to the palm (H3).
 
@@ -126,7 +126,7 @@ S2 exits the motor case from the hole near the ball bearing (H1). Enters the fin
 
 
 
-<center> <img src ="../img/hand/Fig_4-10.png" width="400"> </center>
+<center> <img src ="./img/hand/Fig_4-10.png" width="400"> </center>
 
 
 
@@ -157,7 +157,7 @@ Please follow this [link](wrist_hand_cabling_V1.md#22-thumb-oppose) for an exten
 
 | Left Hand                             | Right Hand                             |
 | :------------------------------------ | :------------------------------------- |
-| <img src ="../img/hand/Abd_left.png"> | <img src ="../img/hand/Abd_right.png"> |
+| <img src ="./img/hand/Abd_left.png"> | <img src ="./img/hand/Abd_right.png"> |
 
 Please follow this [link](wrist_hand_cabling_V1.md#23-fingers-abduction) for an extended HOWTO route the cable.
 
@@ -173,7 +173,7 @@ located here:
 
 | LEFT FOREARM                                                 | RIGHT FOREARM                                                |
 | :----------------------------------------------------------- | :----------------------------------------------------------- |
-| <img src ="../img/lowerArm/Left_motorsV1.png" height=150 width=700> | <img src ="../img/lowerArm/Right_motorsV1.png" height=150 width=700> |
+| <img src ="./img/lowerArm/Left_motorsV1.png" height=150 width=700> | <img src ="./img/lowerArm/Right_motorsV1.png" height=150 width=700> |
 
 are all wired with the cable 0.63mm uncoated from CARLSTAHL GmbH as per the following table:
 
@@ -203,7 +203,7 @@ Here are the sheaths needed for the Thumb proximal Joint.
 
 |                                                   |                                                   |
 | ------------------------------------------------- | ------------------------------------------------- |
-| <img src ="../img/hand/Fig_4-22.png" width="700"> | <img src ="../img/hand/Fig_4-21.png" width="700"> |
+| <img src ="./img/hand/Fig_4-22.png" width="700"> | <img src ="./img/hand/Fig_4-21.png" width="700"> |
 
 !!! note
     For proximal cablings you need to mark with a suitable pen the cable most internal in the finger (palm opposite side). Then leave the cable and make a knot. Then you must pull the cable (the finger will be closed) and you can make the knot on the other cable nearest the palm, without marking with the pen. 
@@ -244,7 +244,7 @@ Located here:
 
 | LEFT FOREARM                              | RIGHT FOREARM                              |
 | :---------------------------------------- | :----------------------------------------- |
-| <img src ="../img/hand/Left_distals.png"> | <img src ="../img/hand/Right_distals.png"> |
+| <img src ="./img/hand/Left_distals.png"> | <img src ="./img/hand/Right_distals.png"> |
 
 Are wired with the following cables:
 
@@ -265,7 +265,7 @@ The cable needed for the Thumb Distal Joint is IITCODE 2391 and the sheath:
 
 
 
-<center> <img src ="../img/hand/Fig_4-31.png" width="300"> </center>
+<center> <img src ="./img/hand/Fig_4-31.png" width="300"> </center>
 
 
 
@@ -309,7 +309,7 @@ Here you can see the schematic of the cabling. The sheaths entering the fingers 
 
 
 
-<center> <img src ="../img/hand/Slider.png" width=300> </center>
+<center> <img src ="./img/hand/Slider.png" width=300> </center>
 
 
 
@@ -334,7 +334,7 @@ Please follow this [link](lower_arm_V1.md#225-ring-and-pinkie) for an extended H
 
 | Wrist motors left arm                                  | Section view left arm                                   |
 | ------------------------------------------------------ | ------------------------------------------------------- |
-| <img src ="../img/hand/Motors_wrist.png" height = 300> | <img src ="../img/hand/Motors_wrist1.png" height = 300> |
+| <img src ="./img/hand/Motors_wrist.png" height = 300> | <img src ="./img/hand/Motors_wrist1.png" height = 300> |
 
 </center>
 
@@ -350,16 +350,16 @@ The overall cables of the wrist are all build from IITCODE 1815 with the followi
 
 From the pictures below you will be able to locate and identify the tendons inside the **Right Forearm** building the active part of the wrist tendons.
 
-<center> <img src ="../img/wrist/Tendons_wrist_right.png" width=500>
-         <img src ="../img/wrist/Tendons_wrist_right_back.png" width=500>
+<center> <img src ="./img/wrist/Tendons_wrist_right.png" width=500>
+         <img src ="./img/wrist/Tendons_wrist_right_back.png" width=500>
 
 </center>
 
 From the pictures below you will be able to locate and identify the tendons inside the **Left Forearm** building the active part of the wrist tendons.
 
 <center>
-    <img src ="../img/wrist/Tendons_wrist_left.png" width=500>
-    <img src ="../img/wrist/Tendons_wrist_left_back.png" width=500>
+    <img src ="./img/wrist/Tendons_wrist_left.png" width=500>
+    <img src ="./img/wrist/Tendons_wrist_left_back.png" width=500>
 
 </center>
 
@@ -369,7 +369,7 @@ To get more details on how to rewire them, please follow this [link](wrist_hand_
 
 
 
-<center> <img src ="../img/hand/Tensioner_V1.png" width=500> </center>
+<center> <img src ="./img/hand/Tensioner_V1.png" width=500> </center>
 
 
 
@@ -398,9 +398,9 @@ From the pictures below you will be able to locate and identify the 2 tendons in
 
 |                                                  |                                                  |
 | ------------------------------------------------ | ------------------------------------------------ |
-| <img src ="../img/wrist/FIG22.PNG" height = 300> | <img src ="../img/wrist/FIG24.PNG" height = 300> |
-| <img src ="../img/wrist/FIG23.PNG" height = 300> | <img src ="../img/wrist/FIG25.PNG" height = 300> |
-| <img src ="../img/wrist/FIG26.PNG" height = 300> |                                                  |
+| <img src ="./img/wrist/FIG22.PNG" height = 300> | <img src ="./img/wrist/FIG24.PNG" height = 300> |
+| <img src ="./img/wrist/FIG23.PNG" height = 300> | <img src ="./img/wrist/FIG25.PNG" height = 300> |
+| <img src ="./img/wrist/FIG26.PNG" height = 300> |                                                  |
 
 
 To get more details on how to rewire them, please follow this [link](wrist_hand_cabling_V1.md#122-cabling).

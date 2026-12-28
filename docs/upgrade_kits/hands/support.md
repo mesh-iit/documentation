@@ -55,7 +55,7 @@ Assemble upgrade support Mais and FTC
 
 ##Assembly sequence##
 <div width="100%">
-    <img src ="../gif/4.gif" width="2000px" height="auto" >
+    <img src ="./gif/4.gif" width="2000px" height="auto" >
 </div>
 
 Mounting the cover (dorsum of the hand):

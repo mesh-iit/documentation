@@ -16,6 +16,7 @@ The Debian image to use depends on the iCub version:
 - iCub from version 1.2 on use the latest version: we kindly recommend you to keep Debian system updated to the last version (at the time of writing it means the 10.x @ May 2021). For persistent filesystem this configuration can be changed without re-burning a new image, you can just edit the configuration files of the network as you would normally do with Linux system.
 
 !!! note
+  
   For further details, please refer to the [iCub Versions](../../icub_versions/index.md).
 
 ## Warning
