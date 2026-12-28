@@ -32,7 +32,7 @@ For each part, there will be a `controlBoard_nws_yarp` device that will open the
 
 - `/<robotPortPrefix>/<partName>/state:o` : Publishes encoders' information for the part
 
-- `/<robotPortPrefix>/<partName>/stateExt:o` : Publishes extended joint-level sensors information for the part (e.g. joint encoders, motor encoders, pwm values), using the structure defined in [stateExt.thrift](https://github.com/robotology/yarp/blob/master/src/libYARP_dev/src/idl/stateExt.thrift)
+- `/<robotPortPrefix>/<partName>/stateExt:o` : Publishes extended joint-level sensors information for the part (e.g. joint encoders, motor encoders, pwm values), using the structure defined in [JointStateData.thrift](https://github.com/robotology/yarp/blob/master/src/libYARP_dev/src/idl/JointStateData.thrift)
 
 - `/<robotPortPrefix>/<partName>/rpc:i` : Exposes several information related to the part via a YARP RPC port
 
@@ -40,7 +40,7 @@ For each part, there will be a `controlBoard_nws_yarp` device that will open the
 
 ### Controlboard client device
 
-The YARP ports are not meant to be accessed directly, but should be accessed instead via the client device [`remote_controlboard`](https://www.yarp.it/latest//classRemoteControlBoard.html). The device will expose sensors data and actuator commands thanks to the related [Motor interfaces](https://www.yarp.it/latest//group__dev__iface__motor.html).
+The YARP ports are not meant to be accessed directly, but should be accessed instead via the client device `remote_controlboard`. The device will expose sensors data and actuator commands thanks to the related [Motor interfaces](https://www.yarp.it/latest//group__dev__iface__motor.html).
 
 ## Inertial Measurements Units (IMUs)
 
@@ -110,7 +110,7 @@ The client device will expose the sensors thanks to the related [Media Interface
 
 ### Depth cameras
 
-Depth cameras, such as the Intel Realsense series of devices, have their capabilities exposed by the [`RgbdSensor_nws_yarp`](https://yarp.it/latest/classRgbdSensor__nws__yarp.html) device. The port names do not follow the convention mentioned above, but use the naming `/<robotPortPrefix>/<cameraName>`. `<cameraName>` is a string that is set as `depthCamera` if only one RGBD device is mounted on the robot.
+Depth cameras, such as the Intel Realsense series of devices, have their capabilities exposed by the `RgbdSensor_nws_yarp` device. The port names do not follow the convention mentioned above, but use the naming `/<robotPortPrefix>/<cameraName>`. `<cameraName>` is a string that is set as `depthCamera` if only one RGBD device is mounted on the robot.
 
 The `RgbdSensor_nws_yarp` device will open the following YARP ports:
 
@@ -122,7 +122,7 @@ The `RgbdSensor_nws_yarp` device will open the following YARP ports:
 
 !!! warning
 
-    These YARP ports are not meant to be accessed directly, but should be accessed instead via the [`RGBDSensorClient`](https://www.yarp.it/latest/classRGBDSensorClient.html) device.
+    These YARP ports are not meant to be accessed directly, but should be accessed instead via the `RGBDSensorClient` device.
 
 The client device will expose sensors related to the following interfaces:
 - [`yarp::dev::IRGBDSensor`](https://yarp.it/latest/classyarp_1_1dev_1_1IRGBDSensor.html)

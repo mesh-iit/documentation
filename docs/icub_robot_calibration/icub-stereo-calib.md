@@ -126,4 +126,4 @@ camCalib --context cameraCalibration --from icubEyes.ini \
 
 Connect each raw camera stream to the corresponding `/in` port and use the `/out` port as the corrected and rectified stream. `camCalib` selects the rectifier from the `projection` key.
 
-Additional information regarding the calibration parameters can be found in the [OpenCV Documentation](http://opencv.jp/opencv-2.2_org/cpp/calib3d_camera_calibration_and_3d_reconstruction.html).
+Additional information regarding the calibration parameters can be found in the [OpenCV Documentation](https://docs.opencv.org/4.13.0/d9/d0c/group__calib3d.html).
