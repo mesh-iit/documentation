@@ -117,4 +117,4 @@ during a simple experiment. Follow the instructions at https://yarp.it/latest/gr
 ![](img/datasetplayer-example.jpg)
 
 ## Tutorials
-Now you are ready to try our tutorials available at http://www.icub.eu/doc/icub-main/icub_tutorials.html.
+Now you are ready to try out our [tutorials](https://robotology.github.io/robotology-documentation/doc/html/icub_tutorials.html).

@@ -12,7 +12,7 @@ with the installation!
 ### Download Keil
 
 You can download Keil at the following address: 
-[Keil MDK Community](https://www2.keil.com/mdk5/install). 
+[Keil MDK Community](https://support.arm.com/documentation/101407/0543/About-uVision/Installation). 
 This will require a registration, after which you will be provided with the download
 link:
 

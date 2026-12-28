@@ -75,7 +75,7 @@ For more detailed information, refer to:
 
 ## Hide the Ubuntu Bar
 
-This guide is based on these [instructions](https://askubuntu.com/a/1264692). 
+This guide is based on these [instructions](https://askubuntu.com/questions/1264686/is-there-a-way-to-hide-ubuntu-dock-and-top-bar-using-terminal/1264692#1264692). 
 
 1. Create a script in the `ergocub-head` home directory:
 
