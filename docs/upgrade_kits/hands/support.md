@@ -63,5 +63,5 @@ pass the hook of the dorsum cover between the steel cable (tendon) and the palm 
 See video
 
 <video style="display: block;margin-left: auto;margin-right: auto;width:70%; border:solid 1px" controls autoplay muted>
-    <source src ="../movie/video.mp4">
+    <source src ="./movie/video.mp4">
 </video>

@@ -19,7 +19,7 @@ This page lists all the sensors mounted on iCub 2.7, and how to access their inf
 |Type |Sensor name| Device | YARP Port |Data pattern | Publish Rate (Hz) |
 | --- | --- | --- | --- | --- | --- |
 |**ControlBoards** | `torso` | EMS+2FOC | `/icub/torso/state:o` | (joint_encoders) | 100|
-| - | - | - | `/icub/torso/stateExt:o` | Defined in [stateExt.thrift](https://github.com/robotology/yarp/blob/master/src/libYARP_dev/src/idl/stateExt.thrift) | 100|
+| - | - | - | `/icub/torso/stateExt:o` | Defined in [JointStateData.thrift](https://github.com/robotology/yarp/blob/master/src/libYARP_dev/src/idl/JointStateData.thrift) | 100|
 |**IMU** | `waist/inertials` | MTB, BNO055 | `/icub/waist/inertials/measures:o` | Defined in  [multipleAnalogSensorsSerializations.thrift](https://github.com/robotology/yarp/blob/master/src/devices/messages/multipleAnalogSensorsMsgs/multipleAnalogSensorsSerializations.thrift) | 100 |
 
 ## Left Arm
