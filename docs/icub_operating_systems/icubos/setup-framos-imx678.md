@@ -60,7 +60,7 @@ After the reboot process:
 2. Follow the interactive procedure and select `Boson for Orin (NGX020)`, the profile for the FRAMOS IMX678 cameras, i.e. `Base + FSM IMX678 (2 CAM)` and finally `orin-nx`.
 3. Once the script exits, run `sync` and `reboot` to finalize the changes.
 
-    ![post-flash](./img/post-flash.png)
+    ![post-flash](../img/post-flash.png)
 
 ## Post-flashing operations
 
