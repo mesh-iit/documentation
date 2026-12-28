@@ -11,6 +11,7 @@ warnings=0
 [filtering]
 checkextern=1
 ignore=
+  https://github.com/mesh-iit/documentation/raw/
   https://wiki.linuxfoundation.org/realtime/*
   https://www.chipquik.com/store/*
   https://clonezilla.org/*
